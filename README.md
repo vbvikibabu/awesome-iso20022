@@ -137,6 +137,7 @@ Banks set their own dates and tolerances within each scheme. Check your own bank
 
 - [PacsLint](https://pacslint.com) - Free browser-based pain.001 checker and fixer (schema, EPC and Swiss rules, structured addresses) and .03 to .09 converter. Files are never uploaded to a server. Built by this list's maintainer.
 - [qrbill](https://github.com/nexys-admin/qrbill) - Generator and validator for Swiss QR-bills.
+- [SafeCAMT](https://safecamt.biteapps.cc/) - Browser-based camt.053 and MT940 to CSV converter with pain.001 and pain.008 checks. Free with limits.
 
 ## Learning
 
